@@ -3,7 +3,7 @@
 A sleek, modern, and dark-themed personal productivity dashboard designed to streamline your daily routine. This is a lightweight static web application built entirely using core front-end technologies.
 
 ## 🚀 Live Demo
-You can view the live deployed project here: **[Insert your Netlify/Deployment Link Here]**
+You can view the live deployed project here: **[https://shravanikamsani.github.io/productivity-dashboard/]**
 
 ---
 
